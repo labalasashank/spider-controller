@@ -1,0 +1,82 @@
+{
+  "host": "0.0.0.0",
+  "port": 8765,
+  "target_hz": 60,
+  "heartbeat_timeout_sec": 2.0,
+  "max_auth_attempts": 5,
+  "auth_lockout_sec": 30.0,
+  "pin_length": 6,
+  "backend": "ds4",
+  "active_profile": "miles_morales",
+  "left_deadzone": 0.12,
+  "right_deadzone": 0.1,
+  "mouse_sensitivity": 18.0,
+  "mouse_accel_exponent": 1.6,
+  "invert_y": false,
+  "trigger_threshold": 0.35,
+  "stick_key_threshold": 0.28,
+  "profiles": {
+    "miles_morales": {
+      "name": "Marvel's Spider-Man: Miles Morales",
+      "description": "Default PC keyboard/mouse bindings inspired by Miles Morales. Verify against your in-game Controls menu and customize as needed.",
+      "bindings": {
+        "A": "space",
+        "B": "ctrl",
+        "X": "mouse_left",
+        "Y": "e",
+        "LB": "q",
+        "RB": "f",
+        "LT": "mouse_right",
+        "RT": "shift",
+        "L3": "v",
+        "R3": "tab",
+        "START": "esc",
+        "SELECT": "m",
+        "DPAD_UP": "up",
+        "DPAD_DOWN": "down",
+        "DPAD_LEFT": "left",
+        "DPAD_RIGHT": "right"
+      },
+      "left_stick_keys": {
+        "up": "w",
+        "down": "s",
+        "left": "a",
+        "right": "d"
+      },
+      "right_stick_mode": "mouse",
+      "trigger_threshold": 0.35,
+      "stick_key_threshold": 0.28
+    },
+    "standard_pc": {
+      "name": "Standard PC WASD",
+      "description": "Generic WASD + mouse look profile for third-person PC games.",
+      "bindings": {
+        "A": "space",
+        "B": "c",
+        "X": "mouse_left",
+        "Y": "e",
+        "LB": "q",
+        "RB": "r",
+        "LT": "mouse_right",
+        "RT": "shift",
+        "L3": "ctrl",
+        "R3": "f",
+        "START": "esc",
+        "SELECT": "tab",
+        "DPAD_UP": "1",
+        "DPAD_DOWN": "2",
+        "DPAD_LEFT": "3",
+        "DPAD_RIGHT": "4"
+      },
+      "left_stick_keys": {
+        "up": "w",
+        "down": "s",
+        "left": "a",
+        "right": "d"
+      },
+      "right_stick_mode": "mouse",
+      "trigger_threshold": 0.35,
+      "stick_key_threshold": 0.28
+    }
+  }
+}

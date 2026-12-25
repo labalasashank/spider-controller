@@ -1,0 +1,35 @@
+# Python PC Receiver
+pc-receiver/.venv/
+pc-receiver/__pycache__/
+pc-receiver/**/__pycache__/
+pc-receiver/.pytest_cache/
+pc-receiver/receiver.log
+*.py[cod]
+*.pyo
+*.pyd
+
+# Android / Gradle
+android-app/.gradle/
+android-app/.kotlin/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+android-app/.idea/
+android-app/*.iml
+android-app/app/*.iml
+android-app/captures/
+android-app/app/release/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
+*.tmp
