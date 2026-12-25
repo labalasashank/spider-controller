@@ -6,6 +6,21 @@ Designed specifically with **Marvel's Spider-Man: Miles Morales (PC)** in mind, 
 
 ---
 
+## Screenshots
+
+### PC Receiver GUI (`run-gui.bat`)
+![Spider Controller PC Receiver GUI](docs/screenshots/pc-receiver-gui.png)
+
+### PC Receiver CLI (`run-cli.bat`)
+![Spider Controller PC Receiver CLI](docs/screenshots/pc-receiver-cli.png)
+
+### Android App UI Reference (v2.0.0 Neon DualSense Layout)
+> *Note: This image is the UI design reference used to build the interactive Jetpack Compose controller screen (no Android device was connected over ADB during capture).*
+
+![Spider Controller Android UI Design Reference](docs/screenshots/android-controller-design.jpg)
+
+---
+
 ## Download (Release v2.0.0)
 
 Grab the ready-to-use files from the **[Releases page](https://github.com/labalasashank/spider-controller/releases/tag/v2.0.0)**:
